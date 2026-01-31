@@ -8,6 +8,7 @@ import (
 	"log"
 	"net/http"
 	"os"
+	"path/filepath"
 	"time"
 
 	"github.com/joho/godotenv"
@@ -34,7 +35,7 @@ func main() {
 	// 2. Use StripPrefix so Go looks for "static/css/style.css"
 	// inside the folder "static" as "css/style.css"
 	mux.Handle("GET /static/", http.StripPrefix("/static/", fs))
-	mux.HandleFunc("GET /countries", homePage)
+	mux.HandleFunc("GET /", homePage)
 	mux.HandleFunc("GET /countries/{countryISOCode}", detailsPage)
 
 	server := http.Server{
@@ -54,15 +55,22 @@ func main() {
 		if err != nil {
 			log.Fatal(err)
 		}
+		//Temporary to download images
+		// path, err := utils.DownloadImageAutoName(fullCountryInfo.CountryFlagURL)
+		// if err != nil {
+		// 	log.Fatal("Error ", err)
+		// }
+		flagImgName := filepath.Base(fullCountryInfo.CountryFlagURL)
+
 		countrySummary := &dto.CountrySummary{
 			Name:           c.Name,
 			ISOCode:        c.ISOCode,
-			CountryFlagURL: fullCountryInfo.CountryFlagURL,
+			CountryFlagURL: fmt.Sprintf("/static/images/%s", flagImgName),
 		}
 		countrySummaryList = append(countrySummaryList, *countrySummary)
 	}
 
-	fmt.Println("Starting HTTP server on port 8000")
+	fmt.Println("Starting HTTP server on port :", port)
 	log.Fatal(server.ListenAndServe())
 
 }
@@ -95,6 +103,8 @@ func detailsPage(w http.ResponseWriter, r *http.Request) {
 	}
 
 	fmt.Println(fullCountryInfo)
+	flagImgName := filepath.Base(fullCountryInfo.CountryFlagURL)
+	fullCountryInfo.CountryFlagURL = fmt.Sprintf("/static/images/%s", flagImgName)
 	tpl.ExecuteTemplate(w, "CountryInfo", fullCountryInfo)
 
 }
