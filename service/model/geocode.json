@@ -1,0 +1,122 @@
+{
+  "documentation": "https://opencagedata.com/api",
+  "licenses": [
+    {
+      "name": "see attribution guide",
+      "url": "https://opencagedata.com/credits"
+    }
+  ],
+  "rate": { "limit": 2500, "remaining": 2497, "reset": 1769385600 },
+  "results": [
+    {
+      "annotations": {
+        "DIGIPIN": "2TF-J7F-86M3",
+        "DMS": {
+          "lat": "22\u00b0 34' 21.52524'' N",
+          "lng": "88\u00b0 21' 50.02308'' E"
+        },
+        "MGRS": "45QXE4021996853",
+        "Maidenhead": "NL42en37qk",
+        "Mercator": { "x": 9836623.829, "y": 2564023.465 },
+        "OSM": {
+          "edit_url": "https://www.openstreetmap.org/edit?relation=9381363#map=17/22.57265/88.36390",
+          "note_url": "https://www.openstreetmap.org/note/new#map=17/22.57265/88.36390&layers=N",
+          "url": "https://www.openstreetmap.org/?mlat=22.57265&mlon=88.36390#map=17/22.57265/88.36390"
+        },
+        "UN_M49": {
+          "regions": {
+            "ASIA": "142",
+            "IN": "356",
+            "SOUTHERN_ASIA": "034",
+            "WORLD": "001"
+          },
+          "statistical_groupings": ["LEDC"]
+        },
+        "callingcode": 91,
+        "currency": {
+          "alternate_symbols": [
+            "Rs",
+            "\u09f3",
+            "\u0af1",
+            "\u0bf9",
+            "\u0930\u0941",
+            "\u20a8"
+          ],
+          "decimal_mark": ".",
+          "html_entity": "&#x20b9;",
+          "iso_code": "INR",
+          "iso_numeric": "356",
+          "name": "Indian Rupee",
+          "smallest_denomination": 50,
+          "subunit": "Paisa",
+          "subunit_to_unit": 100,
+          "symbol": "\u20b9",
+          "symbol_first": 1,
+          "thousands_separator": ","
+        },
+        "flag": "\ud83c\uddee\ud83c\uddf3",
+        "geohash": "tunb6v0x5ypvtjx1r6eq",
+        "qibla": 278.21,
+        "roadinfo": { "drive_on": "left", "speed_in": "km/h" },
+        "sun": {
+          "rise": {
+            "apparent": 1769302140,
+            "astronomical": 1769383860,
+            "civil": 1769300700,
+            "nautical": 1769385480
+          },
+          "set": {
+            "apparent": 1769341740,
+            "astronomical": 1769346360,
+            "civil": 1769343180,
+            "nautical": 1769344800
+          }
+        },
+        "timezone": {
+          "name": "Asia/Kolkata",
+          "now_in_dst": 0,
+          "offset_sec": 19800,
+          "offset_string": "+0530",
+          "short_name": "IST"
+        },
+        "what3words": { "words": "trouble.shorthand.tumblers" },
+        "wikidata": "Q1348"
+      },
+      "bounds": {
+        "northeast": { "lat": 22.6188255, "lng": 88.4610776 },
+        "southwest": { "lat": 22.4520292, "lng": 88.233628 }
+      },
+      "components": {
+        "ISO_3166-1_alpha-2": "IN",
+        "ISO_3166-1_alpha-3": "IND",
+        "ISO_3166-2": ["IN-WB"],
+        "_category": "place",
+        "_normalized_city": "Kolkata",
+        "_type": "city",
+        "city": "Kolkata",
+        "continent": "Asia",
+        "country": "India",
+        "country_code": "in",
+        "state": "West Bengal",
+        "state_code": "WB",
+        "state_district": "Kolkata"
+      },
+      "confidence": 4,
+      "formatted": "Kolkata, India",
+      "geometry": { "lat": 22.5726459, "lng": 88.3638953 }
+    }
+  ],
+  "status": { "code": 200, "message": "OK" },
+  "stay_informed": {
+    "blog": "https://blog.opencagedata.com",
+    "mastodon": "https://en.osm.town/@opencage"
+  },
+  "thanks": "For using an OpenCage API",
+  "timestamp": {
+    "created_http": "Sun, 25 Jan 2026 10:51:26 GMT",
+    "created_unix": 1769338286
+  },
+  "total_results": 1,
+  "__comment__": "https://api.opencagedata.com/geocode/v1/json?key=7cd13c30f1f443478470e5a953952d9c&q=Kolkata"
+}
+

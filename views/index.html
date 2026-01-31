@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Country Explorer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+    <style>
+        .country-card {
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .country-card:hover {
+            transform: scale(1.05);
+        }
+
+        .flag-thumb {
+            height: 120px;
+            object-fit: cover;
+            width: 100%;
+            border-bottom: 1px solid #eee;
+        }
+
+        .center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .is-fixed-top {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 40; /* above content, below modal */
+        }
+        .mr-top-40 {
+            margin-top: 20vh;
+        }
+
+    </style>
+</head>
+
+<body>
+    <section class="hero has-background-dark is-fixed-top">
+        <div class="hero-body">
+            <figure class="image center">
+                <img src="/static/images/Logo1.png" alt="Country Info" style="width:30vh; height:auto">
+            </figure>
+        </div>
+    </section>
+    <section class="section mr-top-40">
+        <div class="container">
+            <div class="columns is-multiline is-mobile is-tablet is-desktop">
+                {{ range . }}
+                {{ template "CountryThumb" . }}
+                {{ end }}
+            </div>
+        </div>
+    </section>
+
+    <div id="details-modal" class="modal">
+        <div class="modal-background" onclick="closeModal()"></div>
+        <div class="modal-card">
+            <header class="modal-card-head">
+                <p class="modal-card-title">Country Details</p>
+                <button class="delete" aria-label="close" onclick="closeModal()"></button>
+            </header>
+            <section class="modal-card-body" id="modal-content">
+                <div iclass="has-text-centered"><button
+                        class="button is-loading is-ghost">Loading...</button></div>
+            </section>
+            <footer class="modal-card-foot">
+                <button class="button is-primary" onclick="closeModal()">Close</button>
+            </footer>
+        </div>
+    </div>
+
+
+    <script>
+        function closeModal() {
+            document.getElementById('details-modal').classList.remove('is-active');
+            document.getElementById("modal-content").innerHTML = '<div class="has-text-centered"><button class="button is-loading is-ghost">Loading...</button></div>'
+        }
+    </script>
+</body>
+
+</html>

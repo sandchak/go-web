@@ -1,0 +1,18 @@
+{{ define "CountryThumb" }}
+<div class="column is-one-quarter-desktop is-one-third-tablet is-half-mobile">
+    <div class="card country-card" hx-get="/countries/{{ .ISOCode }}" hx-target="#modal-content"
+        hx-swap="innerHTML"
+        onclick="document.getElementById('details-modal').classList.add('is-active')">
+        <header class="card-header">
+            <p class="card-header-title is-size-6">{{ .Name }}</p>
+        </header>
+        <div class="card-content">
+            <div class="card-image">
+                <figure class="image">
+                    <img src="{{ .CountryFlagURL }}" alt="India Flag" class="flag-thumb">
+                </figure>
+            </div>
+        </div>
+    </div>
+</div>
+{{ end }}

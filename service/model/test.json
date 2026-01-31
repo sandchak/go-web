@@ -1,0 +1,201 @@
+{
+  "documentation": "https://opencagedata.com/api",
+  "licenses": [
+    {
+      "name": "see attribution guide",
+      "url": "https://opencagedata.com/credits"
+    }
+  ],
+  "rate": { "limit": 2500, "remaining": 2493, "reset": 1769385600 },
+  "results": [
+    {
+      "annotations": {
+        "DMS": {
+          "lat": "17\u00b0 58' 16.37328'' N",
+          "lng": "76\u00b0 47' 34.12608'' W"
+        },
+        "MGRS": "18QUE1015287917",
+        "Maidenhead": "FK17ox43uc",
+        "Mercator": { "x": -8548536.817, "y": 2021002.859 },
+        "OSM": {
+          "edit_url": "https://www.openstreetmap.org/edit?node=53371112#map=17/17.97121/-76.79281",
+          "note_url": "https://www.openstreetmap.org/note/new#map=17/17.97121/-76.79281&layers=N",
+          "url": "https://www.openstreetmap.org/?mlat=17.97121&mlon=-76.79281#map=17/17.97121/-76.79281"
+        },
+        "UN_M49": {
+          "regions": {
+            "AMERICAS": "019",
+            "CARIBBEAN": "029",
+            "JM": "388",
+            "LATIN_AMERICA": "419",
+            "WORLD": "001"
+          },
+          "statistical_groupings": ["LEDC", "SIDS"]
+        },
+        "callingcode": 1,
+        "currency": {
+          "alternate_symbols": ["J$"],
+          "decimal_mark": ".",
+          "disambiguate_symbol": "J$",
+          "html_entity": "$",
+          "iso_code": "JMD",
+          "iso_numeric": "388",
+          "name": "Jamaican Dollar",
+          "smallest_denomination": 1,
+          "subunit": "Cent",
+          "subunit_to_unit": 100,
+          "symbol": "$",
+          "symbol_first": 1,
+          "thousands_separator": ","
+        },
+        "flag": "\ud83c\uddef\ud83c\uddf2",
+        "geohash": "d71qhx91vv0xcxu9ky0r",
+        "qibla": 60.23,
+        "roadinfo": { "drive_on": "left", "speed_in": "km/h" },
+        "sun": {
+          "rise": {
+            "apparent": 1769341320,
+            "astronomical": 1769336820,
+            "civil": 1769339940,
+            "nautical": 1769338380
+          },
+          "set": {
+            "apparent": 1769381820,
+            "astronomical": 1769299920,
+            "civil": 1769383200,
+            "nautical": 1769384760
+          }
+        },
+        "timezone": {
+          "name": "America/Jamaica",
+          "now_in_dst": 0,
+          "offset_sec": -18000,
+          "offset_string": "-0500",
+          "short_name": "EST"
+        },
+        "what3words": { "words": "matter.relax.firmly" },
+        "wikidata": "Q34692"
+      },
+      "bounds": {
+        "northeast": { "lat": 18.1312148, "lng": -76.6328128 },
+        "southwest": { "lat": 17.8112148, "lng": -76.9528128 }
+      },
+      "components": {
+        "ISO_3166-1_alpha-2": "JM",
+        "ISO_3166-1_alpha-3": "JAM",
+        "ISO_3166-2": ["JM-01"],
+        "_category": "place",
+        "_normalized_city": "Kingston",
+        "_type": "city",
+        "city": "Kingston",
+        "continent": "North America",
+        "country": "Jamaica",
+        "country_code": "jm",
+        "county": "Kingston",
+        "state_district": "Surrey County"
+      },
+      "confidence": 3,
+      "formatted": "Kingston, Jamaica",
+      "geometry": { "lat": 17.9712148, "lng": -76.7928128 }
+    },
+    {
+      "annotations": {
+        "DMS": {
+          "lat": "17\u00b0 58' 9.42060'' N",
+          "lng": "76\u00b0 45' 54.79272'' W"
+        },
+        "MGRS": "18QUE1307287675",
+        "Maidenhead": "FK17ox82ep",
+        "Mercator": { "x": -8545465.223, "y": 2020778.212 },
+        "OSM": {
+          "edit_url": "https://www.openstreetmap.org/edit?relation=6577227#map=17/17.96928/-76.76522",
+          "note_url": "https://www.openstreetmap.org/note/new#map=17/17.96928/-76.76522&layers=N",
+          "url": "https://www.openstreetmap.org/?mlat=17.96928&mlon=-76.76522#map=17/17.96928/-76.76522"
+        },
+        "UN_M49": {
+          "regions": {
+            "AMERICAS": "019",
+            "CARIBBEAN": "029",
+            "JM": "388",
+            "LATIN_AMERICA": "419",
+            "WORLD": "001"
+          },
+          "statistical_groupings": ["LEDC", "SIDS"]
+        },
+        "callingcode": 1,
+        "currency": {
+          "alternate_symbols": ["J$"],
+          "decimal_mark": ".",
+          "disambiguate_symbol": "J$",
+          "html_entity": "$",
+          "iso_code": "JMD",
+          "iso_numeric": "388",
+          "name": "Jamaican Dollar",
+          "smallest_denomination": 1,
+          "subunit": "Cent",
+          "subunit_to_unit": 100,
+          "symbol": "$",
+          "symbol_first": 1,
+          "thousands_separator": ","
+        },
+        "flag": "\ud83c\uddef\ud83c\uddf2",
+        "geohash": "d71qjpjq8tpp6dzhxbs7",
+        "qibla": 60.24,
+        "roadinfo": { "drive_on": "left", "speed_in": "km/h" },
+        "sun": {
+          "rise": {
+            "apparent": 1769341320,
+            "astronomical": 1769336820,
+            "civil": 1769339940,
+            "nautical": 1769338380
+          },
+          "set": {
+            "apparent": 1769381820,
+            "astronomical": 1769299920,
+            "civil": 1769383200,
+            "nautical": 1769384760
+          }
+        },
+        "timezone": {
+          "name": "America/Jamaica",
+          "now_in_dst": 0,
+          "offset_sec": -18000,
+          "offset_string": "-0500",
+          "short_name": "EST"
+        },
+        "what3words": { "words": "pocket.scars.discrepancy" },
+        "wikidata": "Q1473680"
+      },
+      "bounds": {
+        "northeast": { "lat": 17.9860985, "lng": -76.7204775 },
+        "southwest": { "lat": 17.9282139, "lng": -76.8470719 }
+      },
+      "components": {
+        "ISO_3166-1_alpha-2": "JM",
+        "ISO_3166-1_alpha-3": "JAM",
+        "ISO_3166-2": ["JM-01"],
+        "_category": "place",
+        "_type": "county",
+        "continent": "North America",
+        "country": "Jamaica",
+        "country_code": "jm",
+        "county": "Kingston",
+        "state_district": "Surrey County"
+      },
+      "confidence": 6,
+      "formatted": "Kingston, Jamaica",
+      "geometry": { "lat": 17.9692835, "lng": -76.7652202 }
+    }
+  ],
+  "status": { "code": 200, "message": "OK" },
+  "stay_informed": {
+    "blog": "https://blog.opencagedata.com",
+    "mastodon": "https://en.osm.town/@opencage"
+  },
+  "thanks": "For using an OpenCage API",
+  "timestamp": {
+    "created_http": "Sun, 25 Jan 2026 12:07:01 GMT",
+    "created_unix": 1769342821
+  },
+  "total_results": 2
+}
